@@ -187,4 +187,6 @@ X8  : 0x0000007864678440 [u_cleanup60 + offset]
 
 При этом в массив функций для **u_cleanup_60** добавился адрес функции **dlsym**, адрес которой относительно базового адреса libicuuc.so может быть найден, как представлено на рис. .10
 
+![](https://github.com/IgorKurylev/arm_rop_report/blob/master/pics/dlsym_adr.png)
+
 Рис. .10 нахождение адреса **dlsym**
